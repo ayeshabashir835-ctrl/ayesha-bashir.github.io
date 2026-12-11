@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Ayesha Bashir</title>
+<meta name="description" content="PhD research of Ayesha Bashir: graph-based machine-learning models for classification of complex networks, graph descriptors, fold-consistent validation and QSPR.">
+<meta name="author" content="Ayesha Bashir">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Research | Ayesha Bashir">
+<meta property="og:description" content="PhD research of Ayesha Bashir: graph-based machine-learning models for classification of complex networks, graph descriptors, fold-consistent validation and QSPR.">
+<meta property="og:site_name" content="Ayesha Bashir | Mathematics Researcher">
+<meta name="theme-color" content="#0B2545">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<!-- Fonts (Lora + Inter). Delete these three lines to use built-in fonts only. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Lora:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress-bar" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Ayesha Bashir, home">
+      <span class="brand-mark" aria-hidden="true">AB</span>
+      <span class="brand-text"><span class="brand-name">Ayesha Bashir</span><span class="brand-sub">Mathematics Researcher</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="research.html" aria-current="page">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="skills.html">Skills &amp; Projects</a></li>
+        <li><a href="certifications.html">Certifications</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <canvas class="net" data-nodes="14" aria-hidden="true"></canvas>
+  <div class="container">
+    <span class="eyebrow">PhD Research</span>
+    <h1>Graph-Based Machine Learning Models for Classification of Complex Networks</h1>
+    <p>with Applications in Decision Making. Doctoral research at CASPAM, Bahauddin Zakariya University, supervised by Dr. Asfand Fahad.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div class="reveal">
+      <div class="section-head"><span class="kicker">A. Overview</span><h2>Why classify networks?</h2></div>
+      <p>Many systems we care about are networks. A metabolic pathway links metabolites through reactions, a protein can be described by the contacts between its structural elements, researchers form collaboration networks, and a molecule is, mathematically, a graph of atoms and bonds. Representing each of these as a graph lets us study them with the same mathematical language.</p>
+      <p>To <em>classify</em> whole networks, for example to decide which group a new network most resembles, a learning algorithm needs numbers rather than drawings. Turning graph structure into numerical descriptors is not a trivial step. Descriptors can be redundant, can hide information, or can quietly use information from the test data during validation. My research studies this step carefully, bringing together graph theory, feature engineering and the validation practice of machine learning.</p>
+    </div>
+    <aside class="card reveal" style="--d:.12s">
+      <h3>At a glance</h3>
+      <dl class="kv">
+        <dt>Status</dt><dd>Ongoing (since September 2023)</dd>
+        <dt>Institution</dt><dd>CASPAM, BZU Multan</dd>
+        <dt>Supervisor</dt><dd>Dr. Asfand Fahad</dd>
+        <dt>Areas</dt><dd>Graph theory, graph-based ML, complex networks, decision support</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head"><span class="kicker">B. Research questions</span><h2>Open questions guiding the work</h2><p>These are research questions and objectives, not completed findings.</p></div>
+    <ol class="q-list" data-stagger>
+      <li class="reveal">How can topological and structural graph descriptors be systematically expanded into richer, more discriminative feature vectors without introducing redundancy?</li>
+      <li class="reveal">How does correlation-based redundancy screening affect classification performance and interpretability across different graph domains (biological, social, synthetic, chemical)?</li>
+      <li class="reveal">How can cross-validation be designed to avoid information leakage when descriptors are computed relative to a reference class?</li>
+      <li class="reveal">Which combinations of descriptors and classifiers generalize best across very different network domains?</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><span class="kicker">C. Computational direction</span><h2>From a graph to a decision</h2></div>
+    <ol class="flow">
+      <li><span class="dot"></span><span class="lbl">Graph / network representation</span></li>
+      <li><span class="dot"></span><span class="lbl">Graph descriptors &amp; feature construction</span></li>
+      <li><span class="dot"></span><span class="lbl">Stacked usefulness-vector representation</span></li>
+      <li><span class="dot"></span><span class="lbl">Redundancy screening</span></li>
+      <li><span class="dot"></span><span class="lbl">Machine-learning classification</span></li>
+      <li><span class="dot"></span><span class="lbl">Fold-consistent model evaluation</span></li>
+      <li><span class="dot"></span><span class="lbl">Potential decision-support applications</span></li>
+    </ol>
+    <p class="flow-note">This shows the general shape of the approach, which is still being developed. It is not a finalized pipeline.</p>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container split">
+    <div>
+      <div class="section-head"><span class="kicker">D. Current research experience</span><h2>What the work involves</h2></div>
+      <ul class="check-list reveal">
+        <li>Develop mathematical representations and graph descriptors for graph-structured data and complex networks.</li>
+        <li>Construct numerical feature representations from graph functionals and usefulness-based descriptors.</li>
+        <li>Investigate descriptor redundancy and feature selection for graph-level machine learning.</li>
+        <li>Apply supervised machine learning methods to graph-level classification and evaluate models using cross-validation and classification metrics.</li>
+        <li>Study reliable feature construction and validation procedures while avoiding information leakage.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="section-head"><span class="kicker">E. Research interests</span><h2>Interests</h2></div>
+      <ul class="chip-list" data-stagger>
+        <li class="chip reveal"><span class="chip-dot"></span>Graph Theory &amp; Complex Networks</li>
+        <li class="chip reveal"><span class="chip-dot"></span>Graph-Based Machine Learning</li>
+        <li class="chip reveal"><span class="chip-dot"></span>Graph-Level Classification</li>
+        <li class="chip reveal"><span class="chip-dot"></span>Topological &amp; Structural Graph Descriptors</li>
+        <li class="chip reveal"><span class="chip-dot"></span>Graph Representation &amp; Feature Construction</li>
+        <li class="chip reveal"><span class="chip-dot"></span>Topological Data Analysis &amp; Structured Data</li>
+        <li class="chip reveal"><span class="chip-dot"></span>Feature Engineering</li>
+        <li class="chip reveal"><span class="chip-dot"></span>Machine-Learning Model Evaluation</li>
+        <li class="chip reveal"><span class="chip-dot"></span>Explainable Machine Learning</li>
+        <li class="chip reveal"><span class="chip-dot"></span>Mathematical Modelling</li>
+        <li class="chip reveal"><span class="chip-dot"></span>Data-Driven Decision Support</li>
+        <li class="chip reveal"><span class="chip-dot"></span>Multi-Criteria Decision-Making</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div>
+      <div class="section-head"><span class="kicker">F. Additional interest</span><h2>QSPR &amp; topological indices</h2></div>
+      <p class="reveal">Alongside network classification, I am interested in mathematical and computational chemistry. Here a molecule is treated as a graph, and graph invariants are used to describe and predict how the compound behaves. This connects mathematical graph structure to the computational analysis of chemical compounds.</p>
+      <ul class="check-list reveal">
+        <li>Quantitative Structure-Property Relationships (QSPR)</li>
+        <li>Graph-based molecular representations</li>
+        <li>Degree-based and Wiener-type topological indices</li>
+        <li>Feature vectors built from graph descriptors</li>
+        <li>Machine-learning-based classification and property prediction</li>
+        <li>Predicting physicochemical properties from molecular graph structure</li>
+      </ul>
+    </div>
+    <div>
+      <div class="section-head"><span class="kicker">G. Research in progress</span><h2>Current manuscript</h2></div>
+      <article class="card wip reveal" id="manuscript">
+  <div class="status-row"><span class="badge badge-gold">Research in progress</span><span class="badge badge-navy" data-ms-status>In preparation</span></div>
+  <h3>Stacked usefulness-vector descriptors for fold-consistent graph-level classification of complex networks</h3>
+  <!-- SUMMARY: replace this paragraph with your verified public abstract when ready. -->
+  <p>This manuscript investigates stacked usefulness-vector descriptors for graph-level classification, focusing on descriptor redundancy, fold-consistent feature construction, and leakage-safe model validation across multiple network domains.</p>
+  <ul class="field-list">
+    <li><span class="k">Authors</span><span class="placeholder-text" data-ms-field="manuscriptAuthors">To be added once confirmed</span></li>
+    <li><span class="k">Journal</span><span class="placeholder-text" data-ms-field="manuscriptJournal">Not yet submitted / to be added</span></li>
+    <li><span class="k">Link / DOI</span><span class="placeholder-text" data-ms-field="manuscriptLink">None yet</span></li>
+  </ul>
+</article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head"><span class="kicker">H. Potential applications</span><h2>Where this could lead</h2><p>These are potential directions, not applications already achieved.</p></div>
+    <div class="grid grid-3" data-stagger>
+      <article class="card lift reveal"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="5" r="2.2"/><circle cx="12" cy="13" r="2.2"/><circle cx="6" cy="19" r="2.2"/><circle cx="18" cy="18" r="2.2"/><path d="M7 7l3.5 4.5M17.2 6.2l-3.7 5M10.4 14.6l-3 3M13.7 14.3l2.8 2.6M7.1 6.3l9.7-1"/></svg></div><h3>Complex network analysis</h3><p class="meta">Comparing and grouping networks by structure.</p></article>
+      <article class="card lift reveal"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div><h3>Scientific &amp; engineering networks</h3><p class="meta">Biological, social and engineered systems represented as graphs.</p></article>
+      <article class="card lift reveal"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div><h3>Network classification</h3><p class="meta">Assigning whole networks to classes from their descriptors.</p></article>
+      <article class="card lift reveal"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-2.1 6.4-6.4 2.1 2.1-6.4z"/></svg></div><h3>Data-driven decision-making</h3><p class="meta">Supporting organizational and multi-criteria decisions with structured data.</p></article>
+      <article class="card lift reveal"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></svg></div><h3>Molecular property screening</h3><p class="meta">Computational screening of drugs and molecules from graph structure.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><span class="kicker">I. Research development</span><h2>Updates</h2><p>New findings, publications, collaborations, talks and projects will appear here.</p></div>
+    <!-- RESEARCH UPDATES: copy one <li> below for each new item
+         (finding, publication, collaboration, conference talk or project), newest first. -->
+    <div class="card reveal">
+      <ul class="field-list" style="margin:0">
+        <li><span class="k">Publications</span><span class="placeholder-text">New papers will be listed here and on the Publications page.</span></li>
+        <li><span class="k">Conference talks</span><span class="placeholder-text">To be added.</span></li>
+        <li><span class="k">Collaborations</span><span class="placeholder-text">To be added.</span></li>
+        <li><span class="k">Projects</span><span class="placeholder-text">To be added.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>Ayesha Bashir</h3>
+        <p>PhD Mathematics Scholar at the Centre for Advanced Studies in Pure and Applied Mathematics (CASPAM), Bahauddin Zakariya University, Multan, Pakistan.</p>
+        <p>Graph Theory · Machine Learning · Complex Networks</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="research.html">Research</a></li><li><a href="publications.html">Publications</a></li><li><a href="teaching.html">Teaching</a></li><li><a href="skills.html">Skills &amp; Projects</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div>
+        <h3>Get in touch</h3>
+        <p><a class="icon-link" href="mailto:ayesha2023@student.bzu.edu.pk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg> ayesha2023@student.bzu.edu.pk</a></p>
+        <p><a href="https://www.linkedin.com/in/ayesha-bashir-2658432b2/" target="_blank" rel="noopener" class="icon-link" aria-label="LinkedIn profile of Ayesha Bashir (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.27V1.73C24 .77 23.2 0 22.22 0z"/></svg> LinkedIn</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Ayesha Bashir. All rights reserved.</span>
+      <span>Academic references available on request.</span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m18 15-6-6-6 6"/></svg></button>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

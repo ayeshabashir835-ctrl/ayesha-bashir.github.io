@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR-USERNAME with your GitHub username after publishing. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-USERNAME.github.io/</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/about.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/research.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/publications.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/teaching.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/skills.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/certifications.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/contact.html</loc></url>
+</urlset>
