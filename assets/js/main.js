@@ -260,4 +260,13 @@
     }
     el.classList.remove("placeholder-text");
   });
+
+  // Visitor statistics (GoatCounter) — only runs when a site code is set in config.js
+  if (cfg.goatcounterCode && /^[a-z0-9-]+$/i.test(cfg.goatcounterCode)) {
+    var gc = document.createElement("script");
+    gc.async = true;
+    gc.src = "https://gc.zgo.at/count.js";
+    gc.setAttribute("data-goatcounter", "https://" + cfg.goatcounterCode + ".goatcounter.com/count");
+    document.body.appendChild(gc);
+  }
 })();
