@@ -17,7 +17,7 @@ window.SITE_CONFIG = {
   /* Academic profiles. Paste the full address of each one when you have it.
      Empty ones are shown as "To be added". */
   googleScholar: "",
-  orcid: "",
+  orcid: "https://orcid.org/0009-0001-5252-1612",
   github: "",
   researchGate: "",
 
