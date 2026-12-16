@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Publications | Ayesha Bashir</title>
-<meta name="description" content="Journal publications of Ayesha Bashir in Mathematics and Fractal and Fractional, with DOI links, plus manuscripts in progress.">
+<meta name="description" content="Journal publications of Ayesha Bashir in Mathematics and Fractal and Fractional, with DOI links.">
 <meta name="author" content="Ayesha Bashir">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Publications | Ayesha Bashir">
-<meta property="og:description" content="Journal publications of Ayesha Bashir in Mathematics and Fractal and Fractional, with DOI links, plus manuscripts in progress.">
+<meta property="og:description" content="Journal publications of Ayesha Bashir in Mathematics and Fractal and Fractional, with DOI links.">
 <meta property="og:site_name" content="Ayesha Bashir | Mathematics Researcher">
 <meta name="theme-color" content="#0B2545">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -44,16 +44,14 @@
 </header>
 <main id="main">
 <section class="page-hero">
-  <svg class="deco" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
-  <g fill="none" stroke="#C9A227" stroke-width="1.2" opacity=".8">
-    <path d="M40 60 L110 30 L160 90 L120 150 L50 130 Z M40 60 L120 150 M110 30 L50 130 M160 90 L40 60"/>
-  </g>
-  <g fill="#C9A227"><circle cx="40" cy="60" r="5"/><circle cx="110" cy="30" r="4"/><circle cx="160" cy="90" r="5"/><circle cx="120" cy="150" r="4"/><circle cx="50" cy="130" r="4"/></g>
-</svg>
-  <div class="container">
+  <canvas class="net" data-nodes="18" aria-hidden="true"></canvas>
+  <div class="container ph-grid">
+    <div>
     <span class="eyebrow">Publications</span>
     <h1>Publications</h1>
-    <p>Peer-reviewed journal articles, with work in progress listed separately.</p>
+    <p>Peer-reviewed journal articles.</p>
+  </div>
+    <canvas data-viz="m5" role="img" aria-label="Animated Hermite-Hadamard inequality for a convex function"></canvas>
   </div>
 </section>
 
@@ -93,13 +91,8 @@
 
 <section class="section section-alt">
   <div class="container">
-    <div class="section-head"><span class="kicker">Work in progress</span><h2>Manuscript in preparation</h2></div>
-    <article class="card wip reveal">
-      <div class="status-row"><span class="badge badge-gold">Manuscript</span><span class="badge badge-navy" data-ms-status>In preparation</span></div>
-      <h3>Stacked usefulness-vector descriptors for fold-consistent graph-level classification of complex networks</h3>
-      <p>Investigates stacked usefulness-vector descriptors for graph-level classification, with a focus on descriptor redundancy and leakage-safe validation.</p>
-      <a class="btn btn-outline btn-sm" href="research.html#manuscript">Read more on the Research page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-    </article>
+    <div class="section-head reveal"><span class="kicker">Ongoing research</span><h2>What I am working on now</h2><p>My doctoral work is on graph descriptors and machine learning for classifying complex networks. New papers will be listed here after publication.</p></div>
+    <a class="btn btn-outline btn-sm" href="research.html">See my research area</a>
   </div>
 </section>
 
@@ -131,5 +124,6 @@
 <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m18 15-6-6-6 6"/></svg></button>
 <script src="assets/js/config.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/viz.js"></script>
 </body>
 </html>

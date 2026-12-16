@@ -44,16 +44,14 @@
 </header>
 <main id="main">
 <section class="page-hero">
-  <svg class="deco" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
-  <g fill="none" stroke="#C9A227" stroke-width="1.2" opacity=".8">
-    <path d="M40 60 L110 30 L160 90 L120 150 L50 130 Z M40 60 L120 150 M110 30 L50 130 M160 90 L40 60"/>
-  </g>
-  <g fill="#C9A227"><circle cx="40" cy="60" r="5"/><circle cx="110" cy="30" r="4"/><circle cx="160" cy="90" r="5"/><circle cx="120" cy="150" r="4"/><circle cx="50" cy="130" r="4"/></g>
-</svg>
-  <div class="container">
+  <canvas class="net" data-nodes="18" aria-hidden="true"></canvas>
+  <div class="container ph-grid">
+    <div>
     <span class="eyebrow">Teaching</span>
     <h1>Teaching experience</h1>
     <p>University and college mathematics and statistics teaching, alongside my doctoral research.</p>
+  </div>
+    <canvas data-viz="lecture" role="img" aria-label="A lecture: a teacher at the board, showing a different subject every few seconds"></canvas>
   </div>
 </section>
 
@@ -114,6 +112,7 @@
       <li class="chip reveal"><span class="chip-dot"></span>Statistics</li>
       <li class="chip reveal"><span class="chip-dot"></span>Introductory SPSS</li>
     </ul>
+    <div class="subjects"><figure class="viz reveal"><canvas data-viz="tCalc" role="img" aria-label="Calculus: Tangent line and area"></canvas><figcaption><b>Calculus</b>Tangent line and area</figcaption></figure><figure class="viz reveal"><canvas data-viz="tLin" role="img" aria-label="Linear Algebra: A matrix moves the grid"></canvas><figcaption><b>Linear Algebra</b>A matrix moves the grid</figcaption></figure><figure class="viz reveal"><canvas data-viz="tTop" role="img" aria-label="Topology: Shapes change, the hole stays"></canvas><figcaption><b>Topology</b>Shapes change, the hole stays</figcaption></figure><figure class="viz reveal"><canvas data-viz="tMeas" role="img" aria-label="Measure Theory: Simple functions fill the area"></canvas><figcaption><b>Measure Theory</b>Simple functions fill the area</figcaption></figure><figure class="viz reveal"><canvas data-viz="tDisc" role="img" aria-label="Discrete Mathematics: One path through every edge"></canvas><figcaption><b>Discrete Mathematics</b>One path through every edge</figcaption></figure><figure class="viz reveal"><canvas data-viz="tStat" role="img" aria-label="Statistics: Data form a bell curve"></canvas><figcaption><b>Statistics</b>Data form a bell curve</figcaption></figure><figure class="viz reveal"><canvas data-viz="tAlg" role="img" aria-label="Basic Algebra: Roots of a quadratic"></canvas><figcaption><b>Basic Algebra</b>Roots of a quadratic</figcaption></figure><figure class="viz reveal"><canvas data-viz="helix" role="img" aria-label="Differential Geometry: T, N and B along a helix"></canvas><figcaption><b>Differential Geometry</b>T, N and B along a helix</figcaption></figure></div>
   </div>
 </section>
 
@@ -145,5 +144,6 @@
 <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m18 15-6-6-6 6"/></svg></button>
 <script src="assets/js/config.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/viz.js"></script>
 </body>
 </html>

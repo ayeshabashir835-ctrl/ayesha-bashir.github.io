@@ -24,13 +24,5 @@ window.SITE_CONFIG = {
   /* Visitor statistics (GoatCounter, free, no cookies).
      After signing up at goatcounter.com, write ONLY your site code here,
      e.g. "ayeshabashir" for ayeshabashir.goatcounter.com. Leave "" to switch off. */
-  goatcounterCode: "",
-
-  /* Manuscript in progress (Research page and Publications page).
-     Use only a status that is true today, e.g. "In preparation",
-     "Under review" or "Preprint". */
-  manuscriptStatus: "In preparation",
-  manuscriptJournal: "",   // fill in only once submitted/accepted
-  manuscriptAuthors: "",   // e.g. "Ayesha Bashir, Asfand Fahad" — only once confirmed
-  manuscriptLink: ""       // preprint or DOI link, only once one exists
+  goatcounterCode: ""
 };

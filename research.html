@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research | Ayesha Bashir</title>
-<meta name="description" content="PhD research of Ayesha Bashir: graph-based machine-learning models for classification of complex networks, graph descriptors, fold-consistent validation and QSPR.">
+<meta name="description" content="PhD research of Ayesha Bashir: graph-based machine-learning models for classification of complex networks, graph descriptors, model validation and QSPR.">
 <meta name="author" content="Ayesha Bashir">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Research | Ayesha Bashir">
-<meta property="og:description" content="PhD research of Ayesha Bashir: graph-based machine-learning models for classification of complex networks, graph descriptors, fold-consistent validation and QSPR.">
+<meta property="og:description" content="PhD research of Ayesha Bashir: graph-based machine-learning models for classification of complex networks, graph descriptors, model validation and QSPR.">
 <meta property="og:site_name" content="Ayesha Bashir | Mathematics Researcher">
 <meta name="theme-color" content="#0B2545">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -44,18 +44,21 @@
 </header>
 <main id="main">
 <section class="page-hero">
-  <canvas class="net" data-nodes="14" aria-hidden="true"></canvas>
-  <div class="container">
+  <canvas class="net" data-nodes="18" aria-hidden="true"></canvas>
+  <div class="container ph-grid">
+    <div>
     <span class="eyebrow">PhD Research</span>
     <h1>Graph-Based Machine Learning Models for Classification of Complex Networks</h1>
     <p>with Applications in Decision Making. Doctoral research at CASPAM, Bahauddin Zakariya University, supervised by Dr. Asfand Fahad.</p>
+  </div>
+    <canvas data-viz="classes" role="img" aria-label="Networks separating into two classes"></canvas>
   </div>
 </section>
 
 <section class="section">
   <div class="container split">
     <div class="reveal">
-      <div class="section-head"><span class="kicker">A. Overview</span><h2>Why classify networks?</h2></div>
+      <div class="section-head"><span class="kicker">Overview</span><h2>Why classify networks?</h2></div>
       <p>Many systems we care about are networks. A metabolic pathway links metabolites through reactions, a protein can be described by the contacts between its structural elements, researchers form collaboration networks, and a molecule is, mathematically, a graph of atoms and bonds. Representing each of these as a graph lets us study them with the same mathematical language.</p>
       <p>To <em>classify</em> whole networks, for example to decide which group a new network most resembles, a learning algorithm needs numbers rather than drawings. Turning graph structure into numerical descriptors is not a trivial step. Descriptors can be redundant, can hide information, or can quietly use information from the test data during validation. My research studies this step carefully, bringing together graph theory, feature engineering and the validation practice of machine learning.</p>
     </div>
@@ -73,46 +76,77 @@
 
 <section class="section section-alt">
   <div class="container">
-    <div class="section-head"><span class="kicker">B. Research questions</span><h2>Open questions guiding the work</h2><p>These are research questions and objectives, not completed findings.</p></div>
-    <ol class="q-list" data-stagger>
+    <div class="row"><div><div class="section-head"><span class="kicker">Research questions</span><h2>Open questions guiding the work</h2><p>These are research questions and objectives, not completed findings.</p></div>
+    </div><figure class="viz reveal"><canvas data-viz="corr" role="img" aria-label="RQ2 in a picture: finding descriptors that repeat each other"></canvas><figcaption>RQ2 in a picture: finding descriptors that repeat each other</figcaption></figure></div>
+    <ol style="margin-top:34px" class="q-list" data-stagger>
       <li class="reveal">How can topological and structural graph descriptors be systematically expanded into richer, more discriminative feature vectors without introducing redundancy?</li>
       <li class="reveal">How does correlation-based redundancy screening affect classification performance and interpretability across different graph domains (biological, social, synthetic, chemical)?</li>
-      <li class="reveal">How can cross-validation be designed to avoid information leakage when descriptors are computed relative to a reference class?</li>
+      <li class="reveal">How can models be validated so that the results are fair and repeatable?</li>
       <li class="reveal">Which combinations of descriptors and classifiers generalize best across very different network domains?</li>
     </ol>
   </div>
 </section>
 
+<section class="section" id="story">
+  <div class="container">
+    <div class="section-head"><span class="kicker">Computational direction</span><h2>From a graph to a decision</h2><p>Scroll to follow the approach. It is still being developed and is not a finalized pipeline. Apart from the paracetamol graph, the pictures use illustrative data, not results.</p></div>
+    <div class="story">
+      <div class="story-pic viz"><canvas role="img" aria-label="Graph representation"></canvas><div class="story-bar"><span class="story-no">Step 1 of 7</span><button type="button">Replay</button></div></div>
+      <ol class="story-steps">
+        <li data-step="molecule"><h3>Graph representation</h3><p>A network or a molecule is written as a graph. Here the atoms of paracetamol become vertices and its bonds become edges.</p></li>
+        <li data-step="paths"><h3>Graph descriptors and feature construction</h3><p>Structure is turned into numbers. One example is the Wiener index, the sum of all shortest-path distances.</p></li>
+        <li data-step="stack"><h3>Feature vector</h3><p>The numbers are placed together in one vector, so each graph becomes one row of data.</p></li>
+        <li data-step="corr"><h3>Redundancy screening</h3><p>Some descriptors repeat the same information. Correlation shows which ones, so that they can be removed.</p></li>
+        <li data-step="classes"><h3>Machine-learning classification</h3><p>Every graph is now a point. A supervised model learns a boundary between the classes.</p></li>
+        <li data-step="folds"><h3>Model evaluation</h3><p>The data are split into folds. Each fold is used once for testing, and the model does not see it during training.</p></li>
+        <li data-step="rank"><h3>Potential decision-support applications</h3><p>Scores built from graph structure could help to compare and rank options.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="qspr">
+  <div class="container">
+    <div class="row"><div><div class="section-head"><span class="kicker">Additional interest</span><h2>QSPR &amp; topological indices</h2></div>
+      <p class="reveal">Alongside network classification, I am interested in mathematical and computational chemistry. Here a molecule is treated as a graph, and graph invariants are used to describe and predict how the compound behaves. This connects mathematical graph structure to the computational analysis of chemical compounds.</p>
+      <ul class="check-list reveal">
+        <li>Quantitative Structure-Property Relationships (QSPR)</li>
+        <li>Graph-based molecular representations</li>
+        <li>Degree-based and Wiener-type topological indices</li>
+        <li>Feature vectors built from graph descriptors</li>
+        <li>Machine-learning-based classification and property prediction</li>
+        <li>Predicting physicochemical properties from molecular graph structure</li>
+      </ul></div><figure class="viz reveal"><canvas data-viz="molecule" role="img" aria-label="A molecule as a graph: atoms become vertices, bonds become edges"></canvas><figcaption>A molecule as a graph: atoms become vertices, bonds become edges</figcaption></figure></div>
+    <div style="margin-top:52px"><h3 style="font-size:1.5rem">Try it: build the Wiener index</h3><p style="max-width:44em">Click two vertices to light up a shortest path between them. Each new pair adds its distance to the total. The same idea leads to the <button type="button" class="ix" data-k="hwi">hyper-Wiener index</button>; the formula of the <button type="button" class="ix" data-k="wi">Wiener index</button> appears when you point at its name.</p>
+    <div class="tabs" id="tabs" role="group" aria-label="Choose a graph"></div>
+    <div class="card lab"><svg id="lab" viewBox="0 0 560 440" role="group" aria-label="Graph with clickable vertices"></svg>
+      <div class="read"><p class="msg" id="msg" aria-live="polite"></p><div class="total"><strong id="sum">0</strong><span id="pairs"></span></div><div class="mat" id="mat" aria-hidden="true"></div>
+      <div class="acts"><button type="button" class="btn gold" id="fill">Add remaining pairs</button><button type="button" class="btn" id="reset">Start again</button></div></div></div></div>
+  </div>
+</section>
+
 <section class="section">
   <div class="container">
-    <div class="section-head"><span class="kicker">C. Computational direction</span><h2>From a graph to a decision</h2></div>
-    <ol class="flow">
-      <li><span class="dot"></span><span class="lbl">Graph / network representation</span></li>
-      <li><span class="dot"></span><span class="lbl">Graph descriptors &amp; feature construction</span></li>
-      <li><span class="dot"></span><span class="lbl">Stacked usefulness-vector representation</span></li>
-      <li><span class="dot"></span><span class="lbl">Redundancy screening</span></li>
-      <li><span class="dot"></span><span class="lbl">Machine-learning classification</span></li>
-      <li><span class="dot"></span><span class="lbl">Fold-consistent model evaluation</span></li>
-      <li><span class="dot"></span><span class="lbl">Potential decision-support applications</span></li>
-    </ol>
-    <p class="flow-note">This shows the general shape of the approach, which is still being developed. It is not a finalized pipeline.</p>
+    <div class="row flip"><div class="reveal"><div class="section-head"><span class="kicker">Research in progress</span><h2>What I am working on now</h2></div>
+      <p>I work on how the structure of a network can be turned into useful numbers, and on how to test machine-learning models with those numbers fairly.</p>
+      <p>This is part of my doctoral research. Details will be shared here after publication.</p></div><figure class="viz reveal"><canvas data-viz="folds" role="img" aria-label="Five-fold cross-validation"></canvas><figcaption>Five-fold cross-validation, a standard way to test a model</figcaption></figure></div>
   </div>
 </section>
 
 <section class="section section-alt">
   <div class="container split">
     <div>
-      <div class="section-head"><span class="kicker">D. Current research experience</span><h2>What the work involves</h2></div>
+      <div class="section-head"><span class="kicker">Current research experience</span><h2>What the work involves</h2></div>
       <ul class="check-list reveal">
         <li>Develop mathematical representations and graph descriptors for graph-structured data and complex networks.</li>
-        <li>Construct numerical feature representations from graph functionals and usefulness-based descriptors.</li>
+        <li>Construct numerical feature representations from graph structure.</li>
         <li>Investigate descriptor redundancy and feature selection for graph-level machine learning.</li>
         <li>Apply supervised machine learning methods to graph-level classification and evaluate models using cross-validation and classification metrics.</li>
         <li>Study reliable feature construction and validation procedures while avoiding information leakage.</li>
       </ul>
     </div>
     <div>
-      <div class="section-head"><span class="kicker">E. Research interests</span><h2>Interests</h2></div>
+      <div class="section-head"><span class="kicker">Research interests</span><h2>Interests</h2></div>
       <ul class="chip-list" data-stagger>
         <li class="chip reveal"><span class="chip-dot"></span>Graph Theory &amp; Complex Networks</li>
         <li class="chip reveal"><span class="chip-dot"></span>Graph-Based Machine Learning</li>
@@ -132,39 +166,8 @@
 </section>
 
 <section class="section">
-  <div class="container split">
-    <div>
-      <div class="section-head"><span class="kicker">F. Additional interest</span><h2>QSPR &amp; topological indices</h2></div>
-      <p class="reveal">Alongside network classification, I am interested in mathematical and computational chemistry. Here a molecule is treated as a graph, and graph invariants are used to describe and predict how the compound behaves. This connects mathematical graph structure to the computational analysis of chemical compounds.</p>
-      <ul class="check-list reveal">
-        <li>Quantitative Structure-Property Relationships (QSPR)</li>
-        <li>Graph-based molecular representations</li>
-        <li>Degree-based and Wiener-type topological indices</li>
-        <li>Feature vectors built from graph descriptors</li>
-        <li>Machine-learning-based classification and property prediction</li>
-        <li>Predicting physicochemical properties from molecular graph structure</li>
-      </ul>
-    </div>
-    <div>
-      <div class="section-head"><span class="kicker">G. Research in progress</span><h2>Current manuscript</h2></div>
-      <article class="card wip reveal" id="manuscript">
-  <div class="status-row"><span class="badge badge-gold">Research in progress</span><span class="badge badge-navy" data-ms-status>In preparation</span></div>
-  <h3>Stacked usefulness-vector descriptors for fold-consistent graph-level classification of complex networks</h3>
-  <!-- SUMMARY: replace this paragraph with your verified public abstract when ready. -->
-  <p>This manuscript investigates stacked usefulness-vector descriptors for graph-level classification, focusing on descriptor redundancy, fold-consistent feature construction, and leakage-safe model validation across multiple network domains.</p>
-  <ul class="field-list">
-    <li><span class="k">Authors</span><span class="placeholder-text" data-ms-field="manuscriptAuthors">To be added once confirmed</span></li>
-    <li><span class="k">Journal</span><span class="placeholder-text" data-ms-field="manuscriptJournal">Not yet submitted / to be added</span></li>
-    <li><span class="k">Link / DOI</span><span class="placeholder-text" data-ms-field="manuscriptLink">None yet</span></li>
-  </ul>
-</article>
-    </div>
-  </div>
-</section>
-
-<section class="section section-alt">
   <div class="container">
-    <div class="section-head"><span class="kicker">H. Potential applications</span><h2>Where this could lead</h2><p>These are potential directions, not applications already achieved.</p></div>
+    <div class="section-head"><span class="kicker">Potential applications</span><h2>Where this could lead</h2><p>These are potential directions, not applications already achieved.</p></div>
     <div class="grid grid-3" data-stagger>
       <article class="card lift reveal"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="5" r="2.2"/><circle cx="12" cy="13" r="2.2"/><circle cx="6" cy="19" r="2.2"/><circle cx="18" cy="18" r="2.2"/><path d="M7 7l3.5 4.5M17.2 6.2l-3.7 5M10.4 14.6l-3 3M13.7 14.3l2.8 2.6M7.1 6.3l9.7-1"/></svg></div><h3>Complex network analysis</h3><p class="meta">Comparing and grouping networks by structure.</p></article>
       <article class="card lift reveal"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div><h3>Scientific &amp; engineering networks</h3><p class="meta">Biological, social and engineered systems represented as graphs.</p></article>
@@ -175,11 +178,12 @@
   </div>
 </section>
 
+<!-- UPDATES: hidden until there is something to show. Delete this line and the last line of this block to bring it back.
 <section class="section">
   <div class="container">
-    <div class="section-head"><span class="kicker">I. Research development</span><h2>Updates</h2><p>New findings, publications, collaborations, talks and projects will appear here.</p></div>
-    <!-- RESEARCH UPDATES: copy one <li> below for each new item
-         (finding, publication, collaboration, conference talk or project), newest first. -->
+    <div class="section-head"><span class="kicker">Research development</span><h2>Updates</h2><p>New findings, publications, collaborations, talks and projects will appear here.</p></div>
+     RESEARCH UPDATES: copy one <li> below for each new item
+         (finding, publication, collaboration, conference talk or project), newest first. 
     <div class="card reveal">
       <ul class="field-list" style="margin:0">
         <li><span class="k">Publications</span><span class="placeholder-text">New papers will be listed here and on the Publications page.</span></li>
@@ -190,7 +194,7 @@
     </div>
   </div>
 </section>
-
+-->
 </main>
 <footer class="site-footer">
   <div class="container">
@@ -219,5 +223,7 @@
 <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m18 15-6-6-6 6"/></svg></button>
 <script src="assets/js/config.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/viz.js"></script>
+<script src="assets/js/lab.js"></script>
 </body>
 </html>

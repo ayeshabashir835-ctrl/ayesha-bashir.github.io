@@ -44,16 +44,14 @@
 </header>
 <main id="main">
 <section class="page-hero">
-  <svg class="deco" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
-  <g fill="none" stroke="#C9A227" stroke-width="1.2" opacity=".8">
-    <path d="M40 60 L110 30 L160 90 L120 150 L50 130 Z M40 60 L120 150 M110 30 L50 130 M160 90 L40 60"/>
-  </g>
-  <g fill="#C9A227"><circle cx="40" cy="60" r="5"/><circle cx="110" cy="30" r="4"/><circle cx="160" cy="90" r="5"/><circle cx="120" cy="150" r="4"/><circle cx="50" cy="130" r="4"/></g>
-</svg>
-  <div class="container">
+  <canvas class="net" data-nodes="18" aria-hidden="true"></canvas>
+  <div class="container ph-grid">
+    <div>
     <span class="eyebrow">About</span>
     <h1>Ayesha Bashir</h1>
     <p>PhD Mathematics Scholar working at the intersection of graph theory, complex networks and machine learning.</p>
+  </div>
+    <canvas data-viz="communities" role="img" aria-label="Animated network with three communities"></canvas>
   </div>
 </section>
 
@@ -62,20 +60,15 @@
     <div class="reveal">
       <div class="section-head"><span class="kicker">Biography</span><h2>About me</h2></div>
       <p>I am a PhD scholar in Mathematics at the Centre for Advanced Studies in Pure and Applied Mathematics (CASPAM), Bahauddin Zakariya University, Multan, working at the intersection of graph theory, complex networks and machine learning under the supervision of Dr. Asfand Fahad.</p>
-<p>My doctoral research focuses on mathematical representations of graphs, graph descriptors and topological parameters, feature construction, and graph-level classification using machine learning. My current work investigates stacked usefulness-vector descriptors for graph-level classification, with emphasis on descriptor redundancy, fold-consistent feature construction and reliable model validation. My broader interests include topological data analysis, graph representation learning and mathematical approaches to structured data.</p>
+<p>My doctoral research focuses on mathematical representations of graphs, graph descriptors and topological parameters, feature construction, and graph-level classification using machine learning. I work on turning the structure of a network into useful numbers, and on testing machine-learning models with those numbers fairly. My broader interests include topological data analysis, graph representation learning and mathematical approaches to structured data.</p>
 <p>My earlier research, during my MS, was on mathematical inequalities for GA-h-convex functions and related analytical results. Alongside my research, I am building a computational foundation through formal training in supervised and unsupervised machine learning, and I am interested in applying these methods to real-world structured, chemical and graph data.</p>
       <div class="btn-row" style="margin-top:22px">
         <a href="https://www.linkedin.com/in/ayesha-bashir-2658432b2/" target="_blank" rel="noopener" class="btn btn-linkedin" aria-label="Connect on LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.27V1.73C24 .77 23.2 0 22.22 0z"/></svg> Connect on LinkedIn</a>
         <a class="btn btn-outline" data-cv aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg><span class="lbl">CV available on request</span></a>
       </div>
     </div>
-    <div class="reveal" style="--d:.15s"><div class="monogram-wrap monogram-light">
-  <div class="orbit"><span class="node n1"></span><span class="node n2"></span><span class="node n3"></span></div>
-  <div class="orbit o2"><span class="node n4"></span></div>
-  <!-- PHOTO: to change the photo, replace assets/img/profile.jpg with a new 1:1 square JPG
-       (same file name). To go back to the "AB" monogram, replace the <img> line with: AB -->
-  <div class="monogram" data-photo><img src="assets/img/profile.jpg" alt="Portrait of Ayesha Bashir" width="900" height="900" decoding="async"></div>
-</div></div>
+    <div class="reveal" style="--d:.15s"><!-- PHOTO: to change it, replace assets/img/profile.jpg with a new square JPG of the same name -->
+<div class="portrait"><svg class="ring" viewBox="0 0 370 457.5" preserveAspectRatio="none" aria-hidden="true"><path class="dash" pathLength="960" d="M185 484H-6a20 20 0 0 1-20-20V185a211 211 0 0 1 422 0V464a20 20 0 0 1-20 20Z"/><path class="thin" pathLength="960" d="M185 471H1a13 13 0 0 1-13-13V185a197 197 0 0 1 394 0V458a13 13 0 0 1-13 13Z"/><path class="halo n1" pathLength="960" d="M185 484H-6a20 20 0 0 1-20-20V185a211 211 0 0 1 422 0V464a20 20 0 0 1-20 20Z"/><path class="dot n1" pathLength="960" d="M185 484H-6a20 20 0 0 1-20-20V185a211 211 0 0 1 422 0V464a20 20 0 0 1-20 20Z"/><path class="halo n2" pathLength="960" d="M185 484H-6a20 20 0 0 1-20-20V185a211 211 0 0 1 422 0V464a20 20 0 0 1-20 20Z"/><path class="dot n2" pathLength="960" d="M185 484H-6a20 20 0 0 1-20-20V185a211 211 0 0 1 422 0V464a20 20 0 0 1-20 20Z"/><path class="halo n3" pathLength="960" d="M185 484H-6a20 20 0 0 1-20-20V185a211 211 0 0 1 422 0V464a20 20 0 0 1-20 20Z"/><path class="dot n3" pathLength="960" d="M185 484H-6a20 20 0 0 1-20-20V185a211 211 0 0 1 422 0V464a20 20 0 0 1-20 20Z"/><path class="dot n4" pathLength="960" d="M185 471H1a13 13 0 0 1-13-13V185a197 197 0 0 1 394 0V458a13 13 0 0 1-13 13Z"/></svg><img src="assets/img/profile.jpg" alt="Portrait of Ayesha Bashir" width="900" height="900" decoding="async"></div></div>
   </div>
 </section>
 
@@ -83,7 +76,7 @@
   <div class="container">
     <div class="section-head"><span class="kicker">Education</span><h2>Academic background</h2><p>Most recent first.</p></div>
     <ol class="timeline">
-  <li class="tl-item card current">
+  <li class="tl-item card current"><div class="tl-pic"><div>
     <div class="tl-head"><h3>PhD in Mathematics</h3><span class="tl-date">Sep 2023 – Present</span></div>
     <p class="tl-org">Centre for Advanced Studies in Pure and Applied Mathematics (CASPAM), Bahauddin Zakariya University (BZU), Multan, Pakistan</p>
     <span class="badge badge-ok">In progress</span>
@@ -91,23 +84,23 @@
       <dt>Proposed thesis</dt><dd><em>Graph-Based Machine Learning Models for Classification of Complex Networks with Applications in Decision Making</em></dd>
       <dt>Supervisor</dt><dd>Dr. Asfand Fahad</dd>
     </dl>
-  </li>
-  <li class="tl-item card">
+  </div><figure class="viz"><canvas data-viz="communities" role="img" aria-label="Classifying complex networks"></canvas><figcaption>Classifying complex networks</figcaption></figure></div></li>
+  <li class="tl-item card"><div class="tl-pic"><div>
     <div class="tl-head"><h3>MS in Mathematics</h3><span class="tl-date">Graduated January 2022</span></div>
     <p class="tl-org">COMSATS University Islamabad, Vehari Campus, Pakistan</p>
     <dl class="kv">
       <dt>Thesis</dt><dd><em>Hermite-Hadamard Inequality for GA-h-Convex Functions and Related Results</em></dd>
       <dt>Supervisor</dt><dd>Dr. Asfand Fahad</dd>
     </dl>
-  </li>
-  <li class="tl-item card">
+  </div><figure class="viz"><canvas data-viz="m5" role="img" aria-label="Generalised Hermite–Hadamard inequality"></canvas><figcaption>Generalised Hermite–Hadamard inequality</figcaption></figure></div></li>
+  <li class="tl-item card"><div class="tl-pic"><div>
     <div class="tl-head"><h3>BS (Hons) in Mathematics</h3><span class="tl-date">Graduated September 2019</span></div>
     <p class="tl-org">University of Education Lahore, Vehari Campus, Pakistan</p>
     <dl class="kv">
       <dt>Research project</dt><dd><em>Influence for permutations in representation of Symmetric groups S<sub>n</sub>, for n = 5</em></dd>
     </dl>
     <p class="note">Relevant coursework: General Topology, Discrete Structures and Mathematical Statistics (3 credit hours each), which underpin the topological and graph-theoretic direction of my later research.</p>
-  </li>
+  </div><figure class="viz"><canvas data-viz="b3" role="img" aria-label="The 120 elements of S₅"></canvas><figcaption>The 120 elements of S₅</figcaption></figure></div></li>
 </ol>
   </div>
 </section>
@@ -135,6 +128,7 @@
         <li><strong>Machine Learning Specialization</strong>: DeepLearning.AI and Stanford Online (completed October 2026)</li>
         <li><strong>Machine Learning: Theory and Hands-on Practice with Python</strong>: University of Colorado Boulder (completed October 2026)</li>
         <li><strong>Google Data Analysis with Python</strong>: Google (completed November 2026)</li>
+        <li><strong>Network Modeling and Analysis in Python</strong>: University of Michigan (completed November 2026)</li>
         <li><strong>AI For Everyone</strong>: DeepLearning.AI (completed June 2026)</li>
       </ul>
       <p><a href="certifications.html">Certificates and verification links &rarr;</a></p>
@@ -180,5 +174,6 @@
 <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m18 15-6-6-6 6"/></svg></button>
 <script src="assets/js/config.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/viz.js"></script>
 </body>
 </html>

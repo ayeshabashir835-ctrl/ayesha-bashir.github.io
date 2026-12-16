@@ -6,7 +6,7 @@ A plain HTML/CSS/JavaScript site. There is no build step, so you can edit every 
 index.html  about.html  research.html  publications.html
 teaching.html  skills.html  certifications.html  contact.html
 assets/css/style.css     all colours, fonts and animation
-assets/js/config.js      YOUR SETTINGS (CV, photo, profile links, manuscript status)
+assets/js/config.js      YOUR SETTINGS (CV, photo, profile links)
 assets/js/main.js        menu, scroll animations, network background
 assets/img/              favicon and (later) your photo
 assets/cv/               put your CV PDF here
@@ -21,7 +21,6 @@ Open it in Notepad and set any of these:
 - `cvFile`: put a public CV at `assets/cv/cv.pdf`, then write `"assets/cv/cv.pdf"`. Leave out referee emails, date of birth and home address.
 - Photo: your portrait is already included as `assets/img/profile.jpg`. To change it, replace that file with a new square JPG of the same name.
 - `googleScholar`, `orcid`, `github`, `researchGate`: paste each full profile URL.
-- `manuscriptStatus`, `manuscriptJournal`, `manuscriptAuthors`, `manuscriptLink`: change these only when they are true.
 
 Empty values show a neat "To be added" label, so nothing is ever a broken link.
 
@@ -44,3 +43,9 @@ Each page has HTML comments in CAPITALS (for example `NEW PUBLICATION:`) marking
 - **Full author list for the 2024 paper:** search for `et al.` in `index.html` and `publications.html` and replace it.
 - **After your PhD:** change "Sep 2023 – Present" and "In progress" in `about.html` and `index.html`, and change "PhD Mathematics Scholar" to your new title in the header text of every page (use Find & Replace).
 - **Fonts:** headings use Google Fonts (Lora and Inter). To use built-in fonts only, delete the three marked lines in the `<head>` of each page.
+
+## Redesign (December 2026)
+- `assets/js/viz.js` draws every animated picture. To add one: `<figure class="viz"><canvas data-viz="hh"></canvas></figure>`. The names are listed at the top of that file.
+- `assets/js/lab.js` holds the clickable Wiener index and the formula pop-ups.
+- Empty profiles and empty sections are hidden. Add links in `assets/js/config.js`, or search for `hidden until` in `research.html` and `skills.html`.
+- Project process animation (Skills page): edit the step texts in `skills.html`, inside `proc-data`.
