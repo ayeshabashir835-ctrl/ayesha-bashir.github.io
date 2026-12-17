@@ -24,5 +24,5 @@ window.SITE_CONFIG = {
   /* Visitor statistics (GoatCounter, free, no cookies).
      After signing up at goatcounter.com, write ONLY your site code here,
      e.g. "ayeshabashir" for ayeshabashir.goatcounter.com. Leave "" to switch off. */
-  goatcounterCode: ""
+  goatcounterCode: "ayeshabashir"
 };
